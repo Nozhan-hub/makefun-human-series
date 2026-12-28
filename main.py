@@ -6,6 +6,9 @@ This script prints episode 1 and checks every field against the
 brief's character limits before doing so.
 """
 
+import os
+from pathlib import Path
+
 TITLE = "The Night Clerk of Lost Tuesdays"
 HERO = "Bram"
 HERO_IS = (
@@ -59,8 +62,18 @@ def check_limits() -> None:
             raise ValueError(f"{name} must not contain a link")
 
 
+def write_entry() -> Path:
+    """Write the issued entry text where the grader looks for it."""
+    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    out_dir.mkdir(parents=True, exist_ok=True)
+    out_file = out_dir / "entry.txt"
+    out_file.write_text(ENTRY + "\n", encoding="utf-8")
+    return out_file
+
+
 def main() -> None:
     check_limits()
+    write_entry()
     print(TITLE)
     print(f"Hero: {HERO}, {HERO_IS}.")
     print()

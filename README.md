@@ -49,7 +49,9 @@ python3 main.py
 ```
 
 Prints the episode, the two ways, and the standing, after
-checking every field against the brief's length limits.
+checking every field against the brief's length limits. It also
+writes the issued entry text to `$MAKEFUN_OUTPUT_DIR/entry.txt`
+(default `/output/entry.txt`) for the grader.
 
 ## License
 
