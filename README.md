@@ -27,20 +27,31 @@ the old man laughed, and Bram's shadow stayed behind in the
 drawer, neatly folded beside seventeen blue paperclips. Then
 the drawer knocked twice, from the inside.
 
-**Next?**
-- A: Open the drawer and meet whatever is wearing Bram's shadow.
-- B: Burn the remaining Tuesdays so no one can collect his sunrise.
+The viewer chose **A: Open the drawer and meet whatever is
+wearing Bram's shadow** — over burning the remaining Tuesdays.
+Episode 2 starts from that choice.
 
-Both ways cost something: A risks Bram's name and face, B
-destroys every lost day still waiting for its owner.
+## Episode 2
+
+Bram opened the drawer. His shadow stood up first, wearing his coat, his face, and a smile he had never practised. "You delivered a day that wasn't yours," it said. "So I'll collect the sunrise you owe." It stepped out, and every clock in the office lost one minute -- except the one above the door, which began counting down from sunrise. Bram reached for the DELIVERED stamp, but his shadow was already holding it, and on the desk lay a fresh form: One clerk, to be filed under Tuesdays. Then, from inside the empty drawer, a small girl's voice said, "Bram? I tied the knot. Now untie yours."
+
+**Next?**
+- A: Bram signs the form and trades places with his shadow.
+- B: Ask the girl to untie his shadow, though her knot may pull her back.
+
+Both ways cost something: A risks Bram's place in the world,
+B risks pulling the girl back into the drawer she just escaped.
 
 ## Standing
 
-Episode 1 scored **75 points** from the Viewer, who quoted back
-the folded shadow beside seventeen blue paperclips. The issued
-entry text is in `entry.txt` (885 characters, show no. 373).
-More episodes beat fewer: episode 2 follows the viewer's choice,
-and this entry will be updated as the series grows.
+Episode 1 scored **75 points**. Episode 2 scored **77 points**,
+for **152 points** in total, currently ranked **124/582**. The
+Viewer quoted back: "Every clock lost a minute but one, the one
+counting down from sunrise." The issued entry text is in
+`entry.txt` (986 characters, show no. 373). More episodes beat
+fewer: episode 3 follows the viewer's choice between signing
+the form and asking the girl, and this entry will be updated
+as the series grows, one episode a day.
 
 ## Run it
 
@@ -48,7 +59,7 @@ and this entry will be updated as the series grows.
 python3 main.py
 ```
 
-Prints the episode, the two ways, and the standing, after
+Prints episode 2, the two ways, and the standing, after
 checking every field against the brief's length limits. It also
 writes the issued entry text to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (default `/output/entry.txt`) for the grader.

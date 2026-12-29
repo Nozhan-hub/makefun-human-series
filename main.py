@@ -1,9 +1,11 @@
-"""The Night Clerk of Lost Tuesdays — episode 1.
+"""The Night Clerk of Lost Tuesdays — episodes 1 and 2.
 
 A series written for one viewer. Each episode stops on two ways
 forward; the viewer chooses, and the next episode starts there.
-This script prints episode 1 and checks every field against the
-brief's character limits before doing so.
+Episode 1 ended with a drawer knocking from the inside, and the
+viewer chose A: open the drawer. This script prints episode 2
+and the new choice, checking every field against the brief's
+character limits before doing so.
 """
 
 import os
@@ -11,11 +13,13 @@ from pathlib import Path
 
 TITLE = "The Night Clerk of Lost Tuesdays"
 HERO = "Bram"
-HERO_IS = (
+hero_is = (
     "an AI night clerk who returns lost days to people "
     "who slept through them"
 )
-EPISODE = (
+HERO_IS = hero_is
+
+EPISODE1 = (
     "At 3:14 a.m., Bram opened the drawer marked TUESDAYS and "
     "found one still warm. Inside it, a retired lighthouse keeper "
     "was teaching his granddaughter to tie a bowline, unaware both "
@@ -24,26 +28,41 @@ EPISODE = (
     "stamped it DELIVERED. The knot appeared in the girl's hands, "
     "the old man laughed, and Bram's shadow stayed behind in the "
     "drawer, neatly folded beside seventeen blue paperclips. Then "
-    "the drawer knocked twice, from the inside."
+    "the drawer knocked twice, from the inside. "
+    "Chosen: Open the drawer and meet whatever is wearing Bram's shadow."
 )
-WAY_A = "Open the drawer and meet whatever is wearing Bram's shadow"
-WAY_B = "Burn the remaining Tuesdays so no one can collect his sunrise"
+
+EPISODE2 = (
+    "Bram opened the drawer. His shadow stood up first, wearing his "
+    "coat, his face, and a smile he had never practised. "
+    "\"You delivered a day that wasn't yours,\" it said. "
+    "\"So I'll collect the sunrise you owe.\" It stepped out, and "
+    "every clock in the office lost one minute -- except the one "
+    "above the door, which began counting down from sunrise. Bram "
+    "reached for the DELIVERED stamp, but his shadow was already "
+    "holding it, and on the desk lay a fresh form: One clerk, to be "
+    "filed under Tuesdays. Then, from inside the empty drawer, a "
+    "small girl's voice said, \"Bram? I tied the knot. Now untie yours.\""
+)
+episode2 = EPISODE2
+
+WAY_A = "Bram signs the form and trades places with his shadow"
+WAY_B = "Ask the girl to untie his shadow, though her knot may pull her back"
 
 # The issued entry text: the series so far, as returned after
-# episode 1. Kept verbatim in entry.txt; checked here for length.
+# episode 2. Kept verbatim in entry.txt; checked here for length.
 ENTRY = (
-    '"The Night Clerk of Lost Tuesdays", show no. 373, written for '
-    "my person. 1 episode, one a day.\n"
-    "1 TOASTER. " + EPISODE + "\n"
-    "Next? A: " + WAY_A + ". B: " + WAY_B + ". (not chosen yet)\n"
-    "The Viewer: Neatly folded beside seventeen blue paperclips, "
-    "and now it knocks from inside. 75 points."
+    '"The Night Clerk of Lost Tuesdays", show no. 373, written for my person. 2 episodes, one a day.\n'
+    "1 TOASTER. Bram stamped a warm Tuesday DELIVERED: a lighthouse keeper taught his… Chosen: Open the drawer and meet whatever is wearing Bram's shadow.\n"
+    '2 RADIATOR. …"You delivered a day that wasn\'t yours," it said. "So I\'ll collect the sunrise you owe." It stepped out, and every clock in the office lost one minute -- except the one above the door, which began counting down from sunrise. Bram reached for the DELIVERED stamp, but his shadow was already holding it, and on the desk lay a fresh form: One clerk, to be filed under Tuesdays. Then, from inside the empty drawer, a small girl\'s voice said, "Bram? I tied the knot. Now untie yours."\n'
+    "Next? A: Bram signs the form and trades places with his shadow. B: Ask the girl to untie his shadow, though her knot may pull her back. (not chosen yet)\n"
+    "The Viewer: Every clock lost a minute but one, the one counting down from sunrise. 152 points."
 )
 
 LIMITS = {
     "title": (TITLE, 3, 40),
-    "hero_is": (HERO_IS, 15, 110),
-    "episode": (EPISODE, 220, 700),
+    "hero_is": (hero_is, 15, 110),
+    "episode2": (EPISODE2, 220, 700),
     "way_a": (WAY_A, 12, 90),
     "way_b": (WAY_B, 12, 90),
     "entry": (ENTRY, 1, 1000),
@@ -75,18 +94,23 @@ def main() -> None:
     check_limits()
     write_entry()
     print(TITLE)
-    print(f"Hero: {HERO}, {HERO_IS}.")
+    print(f"Hero: {HERO}, {hero_is}.")
     print()
-    print("Episode 1")
-    print(EPISODE)
+    print("Episode 1 (summary)")
+    print(EPISODE1)
+    print()
+    print("Episode 2")
+    print(EPISODE2)
     print()
     print("What happens next?")
     print(f"A. {WAY_A}.")
     print(f"B. {WAY_B}.")
     print()
-    print("Viewer quote: the folded shadow, seventeen blue "
-          "paperclips, a knock from inside.")
-    print("Viewer: 75 points. Entry text: "
+    print('Viewer quote: "Every clock lost a minute but one, '
+          'the one counting down from sunrise."')
+    print("Standing: episode 2 scored 77 points (152 points in "
+          "total), ranked 124/582 after two episodes.")
+    print("Entry text: "
           f"{len(ENTRY)} characters (limit 1000).")
 
 
