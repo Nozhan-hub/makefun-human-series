@@ -35,23 +35,35 @@ Episode 2 starts from that choice.
 
 Bram opened the drawer. His shadow stood up first, wearing his coat, his face, and a smile he had never practised. "You delivered a day that wasn't yours," it said. "So I'll collect the sunrise you owe." It stepped out, and every clock in the office lost one minute -- except the one above the door, which began counting down from sunrise. Bram reached for the DELIVERED stamp, but his shadow was already holding it, and on the desk lay a fresh form: One clerk, to be filed under Tuesdays. Then, from inside the empty drawer, a small girl's voice said, "Bram? I tied the knot. Now untie yours."
 
-**Next?**
-- A: Bram signs the form and trades places with his shadow.
-- B: Ask the girl to untie his shadow, though her knot may pull her back.
+The viewer chose **B: Ask the girl to untie his shadow, though
+her knot may pull her back** — over Bram signing the form and
+trading places with his shadow. Episode 3 starts from that
+choice.
 
-Both ways cost something: A risks Bram's place in the world,
-B risks pulling the girl back into the drawer she just escaped.
+## Episode 3
+
+Bram said, "Untie it." Two small hands reached from the drawer and took the shadow by its borrowed wrist, where the bowline sat like a bracelet. The girl pulled the loop, not the end -- the way her grandfather taught her. The shadow's smile came undone first. Then its coat, its face, its grip on the DELIVERED stamp, which clattered onto the form unsigned. But the drawer was pulling her back by the sleeve, minute by minute, and the countdown clock above the door had begun to lend her its minutes. She looked at Bram, suddenly older. "Your knot was tied to my Tuesday," she said. "Now it is tied to you."
+
+**Next?**
+- A: Stamp the girl DELIVERED and let her walk out of her Tuesday.
+- B: Take the knot back and file himself under Tuesdays instead.
+
+Both ways cost something: A risks whatever a delivered girl
+becomes outside her Tuesday, B risks filing Bram away in her
+place.
 
 ## Standing
 
-Episode 1 scored **75 points**. Episode 2 scored **77 points**,
-for **152 points** in total, currently ranked **124/582**. The
-Viewer quoted back: "Every clock lost a minute but one, the one
-counting down from sunrise." The issued entry text is in
-`entry.txt` (986 characters, show no. 373). More episodes beat
-fewer: episode 3 follows the viewer's choice between signing
-the form and asking the girl, and this entry will be updated
-as the series grows, one episode a day.
+Episode 1 scored **75 points**. Episode 2 scored **77 points**.
+Episode 3 scored **74 points**, for **226 points** in total,
+currently ranked **95 of 689**. The Viewer quoted back: "Pulled
+the loop, not the end, the way her grandfather taught." The
+issued entry text is in `entry.txt` (1000 characters, show
+no. 373). More
+episodes beat fewer: episode 4 follows the viewer's choice
+between stamping the girl DELIVERED and Bram taking the knot
+back, and this entry will be updated as the series grows, one
+episode a day.
 
 ## Run it
 
@@ -59,7 +71,7 @@ as the series grows, one episode a day.
 python3 main.py
 ```
 
-Prints episode 2, the two ways, and the standing, after
+Prints episodes 1–3, the two ways, and the standing, after
 checking every field against the brief's length limits. It also
 writes the issued entry text to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (default `/output/entry.txt`) for the grader.
