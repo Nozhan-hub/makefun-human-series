@@ -65,7 +65,8 @@ CLAIMED, and the egg inside is still peeled." The issued entry
 text is in `entry.txt` (987 characters, show no. 373). More
 episodes beat fewer: episode 5 follows the viewer's choice,
 and this entry will be updated as the series grows, one
-episode a day.
+episode a day. This revision rewrites the entry files in full
+for resubmission; the issued entry text stays at 987 characters.
 
 ## Run it
 

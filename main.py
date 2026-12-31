@@ -8,6 +8,7 @@ slides to Bram, and he files himself under Tuesdays — where
 Sable, a guest night clerk, offers to untie him again. This script
 prints episode 4 and the new choice, checking every field
 against the brief's character limits before doing so.
+Rebuilt in full for the episode 4 resubmission; entry unchanged.
 """
 
 import os
