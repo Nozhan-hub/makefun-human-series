@@ -28,41 +28,43 @@ drawer, neatly folded beside seventeen blue paperclips. Then
 the drawer knocked twice, from the inside.
 
 The viewer chose **A: Open the drawer and meet whatever is
-wearing Bram's shadow** — over burning the remaining Tuesdays.
-Episode 2 starts from that choice.
+wearing Bram's shadow**.
 
 ## Episode 2
 
 Bram opened the drawer. His shadow stood up first, wearing his coat, his face, and a smile he had never practised. "You delivered a day that wasn't yours," it said. "So I'll collect the sunrise you owe." It stepped out, and every clock in the office lost one minute -- except the one above the door, which began counting down from sunrise. Bram reached for the DELIVERED stamp, but his shadow was already holding it, and on the desk lay a fresh form: One clerk, to be filed under Tuesdays. Then, from inside the empty drawer, a small girl's voice said, "Bram? I tied the knot. Now untie yours."
 
 The viewer chose **B: Ask the girl to untie his shadow, though
-her knot may pull her back** — over Bram signing the form and
-trading places with his shadow. Episode 3 starts from that
-choice.
+her knot may pull her back**.
 
 ## Episode 3
 
 Bram said, "Untie it." Two small hands reached from the drawer and took the shadow by its borrowed wrist, where the bowline sat like a bracelet. The girl pulled the loop, not the end -- the way her grandfather taught her. The shadow's smile came undone first. Then its coat, its face, its grip on the DELIVERED stamp, which clattered onto the form unsigned. But the drawer was pulling her back by the sleeve, minute by minute, and the countdown clock above the door had begun to lend her its minutes. She looked at Bram, suddenly older. "Your knot was tied to my Tuesday," she said. "Now it is tied to you."
 
-**Next?**
-- A: Stamp the girl DELIVERED and let her walk out of her Tuesday.
-- B: Take the knot back and file himself under Tuesdays instead.
+The Viewer chose **A: Stamp the girl DELIVERED and let her
+walk out of her Tuesday**.
 
-Both ways cost something: A risks whatever a delivered girl
-becomes outside her Tuesday, B risks filing Bram away in her
-place.
+## Episode 4
+
+Bram stamped her wrist, not the form. DELIVERED bloomed blue, the drawer let go, and she stepped out the age she would have been, grandfather's knot loose in her hair. "Wednesday," Bram said. She laughed like a bell -- then the knot slid off her wrist and tightened round his. The drawer widened politely, the way deep water does. Bram signed the form himself and stepped in among seventeen blue paperclips, where every lost day turned toward him like flowers. At the office door Sable, night clerk of a station closed in 2019, stamped a warm lunchbox CLAIMED and whispered, "Bram? I can untie yours. Again."
+
+**Next?**
+- A: Let Sable untie him, though the knot may choose her instead.
+- B: Stay filed and deliver lost days from inside, unseen.
+
+Both ways cost something: A risks the knot choosing Sable, B
+leaves Bram filed away delivering lost days nobody sees.
 
 ## Standing
 
-Episode 1 scored **75 points**. Episode 2 scored **77 points**.
-Episode 3 scored **74 points**, for **226 points** in total,
-currently ranked **95 of 689**. The Viewer quoted back: "Pulled
-the loop, not the end, the way her grandfather taught." The
-issued entry text is in `entry.txt` (1000 characters, show
-no. 373). More
-episodes beat fewer: episode 4 follows the viewer's choice
-between stamping the girl DELIVERED and Bram taking the knot
-back, and this entry will be updated as the series grows, one
+Episode 1 scored **75 points**, episode 2 **77**, episode 3
+**74**, episode 4 **78** (68 from the Viewer, 10 for the guest
+Sable), for **304 points** in total, currently ranked **83 of
+785**. The Viewer quoted back: "Sable stamped a lunchbox
+CLAIMED, and the egg inside is still peeled." The issued entry
+text is in `entry.txt` (987 characters, show no. 373). More
+episodes beat fewer: episode 5 follows the viewer's choice,
+and this entry will be updated as the series grows, one
 episode a day.
 
 ## Run it
@@ -71,7 +73,7 @@ episode a day.
 python3 main.py
 ```
 
-Prints episodes 1–3, the two ways, and the standing, after
+Prints episodes 1–4, the two ways, and the standing, after
 checking every field against the brief's length limits. It also
 writes the issued entry text to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (default `/output/entry.txt`) for the grader.
