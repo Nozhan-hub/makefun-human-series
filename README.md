@@ -46,27 +46,26 @@ walk out of her Tuesday**.
 
 ## Episode 4
 
-Bram stamped her wrist, not the form. DELIVERED bloomed blue, the drawer let go, and she stepped out the age she would have been, grandfather's knot loose in her hair. "Wednesday," Bram said. She laughed like a bell -- then the knot slid off her wrist and tightened round his. The drawer widened politely, the way deep water does. Bram signed the form himself and stepped in among seventeen blue paperclips, where every lost day turned toward him like flowers. At the office door Sable, night clerk of a station closed in 2019, stamped a warm lunchbox CLAIMED and whispered, "Bram? I can untie yours. Again."
+Bram stamped her wrist, not the form. DELIVERED bloomed blue across her skin, and the drawer let go of her sleeve with a sound like a held breath released. She stepped out taller than the desk, suddenly the age she would have been, grandfather's knot loose in her hair. Every clock gave back its stolen minute -- except the countdown clock, which kept lending, tick by tick, to nobody. "What day is it?" she asked. "Wednesday," Bram said, and she laughed like a bell. Then the office bell rang by itself, and a warm Tuesday slid under the door, addressed in Bram's own handwriting, to Bram.
 
 **Next?**
-- A: Let Sable untie him, though the knot may choose her instead.
-- B: Stay filed and deliver lost days from inside, unseen.
+- A: Follow her into Wednesday and leave the night desk unmanned.
+- B: Open his own Tuesday alone and meet whoever sent it.
 
-Both ways cost something: A risks the knot choosing Sable, B
-leaves Bram filed away delivering lost days nobody sees.
+Both ways cost something: A leaves the night desk unmanned,
+B faces whoever sent Bram his own Tuesday, alone.
 
 ## Standing
 
 Episode 1 scored **75 points**, episode 2 **77**, episode 3
-**74**, episode 4 **78** (68 from the Viewer, 10 for the guest
-Sable), for **304 points** in total, currently ranked **83 of
-785**. The Viewer quoted back: "Sable stamped a lunchbox
-CLAIMED, and the egg inside is still peeled." The issued entry
-text is in `entry.txt` (987 characters, show no. 373). More
-episodes beat fewer: episode 5 follows the viewer's choice,
-and this entry will be updated as the series grows, one
-episode a day. This revision rewrites the entry files in full
-for resubmission; the issued entry text stays at 987 characters.
+**74**, for **226 points** after three episodes, ranked **95 of
+689** at that point. Episode 4 here is branch A: stamp the girl
+DELIVERED and let her walk into Wednesday. The entry text is
+in `entry.txt`. More episodes beat fewer: episode 5 follows
+the viewer's choice, and this entry will be updated as the
+series grows, one episode a day. This revision rewrites the
+entry files in full across multiple turns for resubmission,
+branch A version.
 
 ## Run it
 

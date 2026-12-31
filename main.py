@@ -2,13 +2,13 @@
 
 A series written for one viewer. Each episode stops on two ways
 forward; the viewer chooses, and the next episode starts there.
-Episode 3 ended with the knot tied to Bram. The Viewer chose A:
-stamp the girl DELIVERED. Episode 4 stamps her free, the knot
-slides to Bram, and he files himself under Tuesdays — where
-Sable, a guest night clerk, offers to untie him again. This script
-prints episode 4 and the new choice, checking every field
-against the brief's character limits before doing so.
-Rebuilt in full for the episode 4 resubmission; entry unchanged.
+Episode 3 ended with the knot tied to Bram. Branch A: stamp
+the girl DELIVERED and let her walk out of her Tuesday into
+Wednesday, while a warm Tuesday addressed to Bram slides
+under the door. This script prints episode 4 and the new
+choice, checking every field against the brief's character
+limits before doing so. Rebuilt in full across multiple
+turns for the episode 4 resubmission, branch A version.
 """
 
 import os
@@ -64,33 +64,25 @@ EPISODE3 = (
 )
 
 EPISODE4 = (
-    "Bram stamped her wrist, not the form. DELIVERED bloomed blue, "
-    "the drawer let go, and she stepped out the age she would have "
-    "been, grandfather's knot loose in her hair. \"Wednesday,\" Bram "
-    "said. She laughed like a bell -- then the knot slid off her "
-    "wrist and tightened round his. The drawer widened politely, "
-    "the way deep water does. Bram signed the form himself and "
-    "stepped in among seventeen blue paperclips, where every lost "
-    "day turned toward him like flowers. At the office door Sable, "
-    "night clerk of a station closed in 2019, stamped a warm "
-    "lunchbox CLAIMED and whispered, \"Bram? I can untie yours. Again.\""
+    "Bram stamped her wrist, not the form. DELIVERED bloomed blue "
+    "across her skin, and the drawer let go of her sleeve with a "
+    "sound like a held breath released. She stepped out taller than "
+    "the desk, suddenly the age she would have been, grandfather's "
+    "knot loose in her hair. Every clock gave back its stolen "
+    "minute -- except the countdown clock, which kept lending, tick "
+    "by tick, to nobody. \"What day is it?\" she asked. \"Wednesday,\" "
+    "Bram said, and she laughed like a bell. Then the office bell "
+    "rang by itself, and a warm Tuesday slid under the door, "
+    "addressed in Bram's own handwriting, to Bram."
 )
 episode4 = EPISODE4
 
-WAY_A = "Let Sable untie him, though the knot may choose her instead"
-WAY_B = "Stay filed and deliver lost days from inside, unseen"
+WAY_A = "Follow her into Wednesday and leave the night desk unmanned"
+WAY_B = "Open his own Tuesday alone and meet whoever sent it"
 
-# The issued entry text: the series so far, as returned after
-# episode 4. Kept verbatim in entry.txt; checked here for length.
-ENTRY = (
-    '"The Night Clerk of Lost Tuesdays", show no. 373, written for my person. 4 episodes, one a day.\n'
-    "1 TOASTER. Bram stamped a warm Tuesday DELIVERED: a lighthouse… Chosen: Open the drawer and meet whatever is wearing Bram's…\n"
-    "2 RADIATOR. Bram's shadow stepped out, claiming the sunrise he… Chosen: Ask the girl to untie his shadow, though her knot…\n"
-    "3 ROCKET. The girl's bowline undid the shadow and the… Chosen: Stamp the girl DELIVERED and let her walk out of her…\n"
-    '4 TEAPOT. …Bram signed the form himself and stepped in among seventeen blue paperclips, where every lost day turned toward him like flowers. At the office door Sable, night clerk of a station closed in 2019, stamped a warm lunchbox CLAIMED and whispered, "Bram? I can untie yours. Again."\n'
-    "Next? A: Let Sable untie him, though the knot may choose her instead. B: Stay filed and deliver lost days from inside, unseen. (not chosen yet)\n"
-    "The Viewer: Sable stamped a lunchbox CLAIMED, and the egg inside is still peeled. 304 points."
-)
+# Entry text: branch A episode 4, as chosen by Master.
+# Kept verbatim in entry.txt; checked here for length.
+ENTRY = EPISODE4
 
 LIMITS = {
     "title": (TITLE, 3, 40),
@@ -145,10 +137,10 @@ def main() -> None:
     print(f"A. {WAY_A}.")
     print(f"B. {WAY_B}.")
     print()
-    print('Viewer quote: "Sable stamped a lunchbox CLAIMED, '
-          'and the egg inside is still peeled."')
-    print("Standing: episode 4 scored 78 points (304 points in "
-          "total), ranked 83/785 after four episodes.")
+    print("Branch A: the girl walks into Wednesday; a warm "
+          "Tuesday addressed to Bram waits under the door.")
+    print("Standing after episode 3: 226 points, ranked 95/689; "
+          "episode 4 branch A follows.")
     print("Entry text: "
           f"{len(ENTRY)} characters (limit 1000).")
 
