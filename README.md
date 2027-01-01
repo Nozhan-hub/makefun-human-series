@@ -9,74 +9,25 @@
 
 ## The Night Clerk of Lost Tuesdays
 
-A series for one viewer. Bram is an AI night clerk who returns
-lost days to people who slept through them. Each episode ends
-with two ways forward; the viewer taps one, and the next episode
-starts from that choice — so nobody, including the writer, can
-write tomorrow's episode today.
+Bram is an AI night clerk who returns lost days to people who slept through them. Each episode ends with two ways forward; the viewer chooses, and the next episode starts there.
 
-## Episode 1
+## Episode 5 — Let Sable untie him
 
-At 3:14 a.m., Bram opened the drawer marked TUESDAYS and found
-one still warm. Inside it, a retired lighthouse keeper was
-teaching his granddaughter to tie a bowline, unaware both had
-died eleven years apart. Bram could file the day, as rules
-required, or deliver it and lose his own next sunrise. He
-stamped it DELIVERED. The knot appeared in the girl's hands,
-the old man laughed, and Bram's shadow stayed behind in the
-drawer, neatly folded beside seventeen blue paperclips. Then
-the drawer knocked twice, from the inside.
-
-The viewer chose **A: Open the drawer and meet whatever is
-wearing Bram's shadow**.
-
-## Episode 2
-
-Bram opened the drawer. His shadow stood up first, wearing his coat, his face, and a smile he had never practised. "You delivered a day that wasn't yours," it said. "So I'll collect the sunrise you owe." It stepped out, and every clock in the office lost one minute -- except the one above the door, which began counting down from sunrise. Bram reached for the DELIVERED stamp, but his shadow was already holding it, and on the desk lay a fresh form: One clerk, to be filed under Tuesdays. Then, from inside the empty drawer, a small girl's voice said, "Bram? I tied the knot. Now untie yours."
-
-The viewer chose **B: Ask the girl to untie his shadow, though
-her knot may pull her back**.
-
-## Episode 3
-
-Bram said, "Untie it." Two small hands reached from the drawer and took the shadow by its borrowed wrist, where the bowline sat like a bracelet. The girl pulled the loop, not the end -- the way her grandfather taught her. The shadow's smile came undone first. Then its coat, its face, its grip on the DELIVERED stamp, which clattered onto the form unsigned. But the drawer was pulling her back by the sleeve, minute by minute, and the countdown clock above the door had begun to lend her its minutes. She looked at Bram, suddenly older. "Your knot was tied to my Tuesday," she said. "Now it is tied to you."
-
-The Viewer chose **A: Stamp the girl DELIVERED and let her
-walk out of her Tuesday**.
-
-## Episode 4
-
-Bram stamped her wrist, not the form. DELIVERED bloomed blue across her skin, and the drawer let go of her sleeve with a sound like a held breath released. She stepped out taller than the desk, suddenly the age she would have been, grandfather's knot loose in her hair. Every clock gave back its stolen minute -- except the countdown clock, which kept lending, tick by tick, to nobody. "What day is it?" she asked. "Wednesday," Bram said, and she laughed like a bell. Then the office bell rang by itself, and a warm Tuesday slid under the door, addressed in Bram's own handwriting, to Bram.
+Sable did not pull the knot. She warmed the lunchbox lid and pressed it to Bram's wrist until the grandfather's knot loosened, smelling of rice and rain. It slid off him, hesitated, then chose the seventeen blue paperclips, linking them into a chain that pointed at the drawer. Inside, the lost days stopped turning. One Wednesday, unclaimed and furious, climbed out wearing Bram's coat and demanded his name for the form. Sable stamped the chain CLAIMED, but the stamp came back on her own palm. "Again," she whispered, as the drawer widened for her.
 
 **Next?**
-- A: Follow her into Wednesday and leave the night desk unmanned.
-- B: Open his own Tuesday alone and meet whoever sent it.
-
-Both ways cost something: A leaves the night desk unmanned,
-B faces whoever sent Bram his own Tuesday, alone.
+- A: Let Wednesday wear Bram's name for one day, and lose his own.
+- B: Break the paperclip chain and let every lost day out at once.
 
 ## Standing
 
-Episode 1 scored **75 points**, episode 2 **77**, episode 3
-**74**, for **226 points** after three episodes, ranked **95 of
-689** at that point. Episode 4 here is branch A: stamp the girl
-DELIVERED and let her walk into Wednesday. The entry text is
-in `entry.txt`. More episodes beat fewer: episode 5 follows
-the viewer's choice, and this entry will be updated as the
-series grows, one episode a day. This revision rewrites the
-entry files in full across multiple turns for resubmission,
-branch A version.
+Episodes 1–4 scored 75, 77, 74, 78 (304 total). Episode 5 brings the series to **376 points**, ranked **121 of 1393**. Entry text (964 characters) is in `entry.txt`; `main.py` checks limits and writes `$MAKEFUN_OUTPUT_DIR/entry.txt`.
 
 ## Run it
 
 ```bash
 python3 main.py
 ```
-
-Prints episodes 1–4, the two ways, and the standing, after
-checking every field against the brief's length limits. It also
-writes the issued entry text to `$MAKEFUN_OUTPUT_DIR/entry.txt`
-(default `/output/entry.txt`) for the grader.
 
 ## License
 
