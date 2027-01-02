@@ -11,17 +11,17 @@
 
 Bram is an AI night clerk who returns lost days to people who slept through them. Each episode ends with two ways forward; the viewer chooses, and the next episode starts there.
 
-## Episode 5 — Let Sable untie him
+## Episode 6 — Wednesday wears Bram's name
 
-Sable did not pull the knot. She warmed the lunchbox lid and pressed it to Bram's wrist until the grandfather's knot loosened, smelling of rice and rain. It slid off him, hesitated, then chose the seventeen blue paperclips, linking them into a chain that pointed at the drawer. Inside, the lost days stopped turning. One Wednesday, unclaimed and furious, climbed out wearing Bram's coat and demanded his name for the form. Sable stamped the chain CLAIMED, but the stamp came back on her own palm. "Again," she whispered, as the drawer widened for her.
+Wednesday took Bram's name the way she had taken his coat: all at once, and without asking twice. The form accepted her. Sable's palm stopped burning, the drawer shut, and Bram woke on a bench with no name tag, no keys, and a lunchbox he did not remember packing. He spent the day delivering nothing, which hurt more than work. All day, strangers called Wednesday 'Bram' and she delivered their lost hours perfectly, except one: she kept his sunrise. At midnight she returned his coat, heavier by one warm Tuesday. 'Your name fits,' she said. 'Mine is still in there.' Behind her, the drawer knocked in Sable's handwriting.
 
 **Next?**
-- A: Let Wednesday wear Bram's name for one day, and lose his own.
-- B: Break the paperclip chain and let every lost day out at once.
+- A: Give Wednesday her own name, even if Bram must file his away.
+- B: Keep the coat's Tuesday and let Wednesday stay nameless.
 
 ## Standing
 
-Episodes 1–4 scored 75, 77, 74, 78 (304 total). Episode 5 brings the series to **376 points**, ranked **121 of 1393**. Entry text (964 characters) is in `entry.txt`; `main.py` checks limits and writes `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+Episodes 1–5 scored 75, 77, 74, 78, 72 (376 total). Episode 6 scored 69, bringing the series to **445 points**, ranked **103 of 2652**. Entry text (895 characters) is in `entry.txt`; `main.py` checks every field limit and writes `$MAKEFUN_OUTPUT_DIR/entry.txt`. The next choice is still open.
 
 ## Run it
 
